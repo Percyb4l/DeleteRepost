@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TikTok Unrepost</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">↺</div>
+      <div>
+        <h1>TikTok Unrepost</h1>
+        <p class="subtitle">Elimina reposts de forma masiva</p>
+      </div>
+    </header>
+
+    <section class="status-card" id="status-card">
+      <p class="status-label">Estado</p>
+      <p class="status-text" id="status-text">Abre TikTok e inicia sesión</p>
+    </section>
+
+    <section class="count-card" id="count-card" hidden>
+      <p class="count-number" id="count-number">0</p>
+      <p class="count-label">reposts detectados</p>
+    </section>
+
+    <section class="settings">
+      <label>
+        Retraso mínimo (seg)
+        <input type="number" id="delay-min" min="0.5" max="30" step="0.5" value="1" />
+      </label>
+      <label>
+        Retraso máximo (seg)
+        <input type="number" id="delay-max" min="0.5" max="30" step="0.5" value="3" />
+      </label>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="btn btn-secondary" id="btn-count">
+        Detectar reposts
+      </button>
+      <button type="button" class="btn btn-primary" id="btn-remove" disabled>
+        Eliminar todos
+      </button>
+    </div>
+
+    <p class="hint">
+      Debes estar logueado en
+      <a href="https://www.tiktok.com" target="_blank" rel="noreferrer">tiktok.com</a>.
+      La extensión usa tu sesión actual; nunca pide contraseña.
+    </p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
